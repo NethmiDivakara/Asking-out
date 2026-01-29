@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask Out Page</title>
+    <style>
+        body {
+            text-align: center;
+            margin-top: 50px;
+            font-family: Arial, sans-serif;
+        }
+        img {
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+        }
+        .button-container {
+            margin-top: 20px;
+        }
+        .button-container button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 0 10px;
+            cursor: pointer;
+            transition: transform 0.5s ease;
+        }
+    </style>
+</head>
+<body>
+    <h2>Would you like to go out with me?</h2>
+    <img src="https://media1.tenor.com/images/11c5360a19960c9fe2d014f66c283b06/tenor.gif?itemid=17876456" alt="Cute Image">
+    <div class="button-container">
+        <button id="yes-button" onclick="window.location.href='love.html'">Yes</button>
+        <button id="no-button" onclick="moveButton()">No</button>
+    </div>
+
+    <script>
+        function moveButton() {
+            var button = document.getElementById('no-button');
+            var maxWidth = window.innerWidth / 2;
+            var maxHeight = window.innerHeight / 2;
+            var x = Math.floor(Math.random() * maxWidth);
+            var y = Math.floor(Math.random() * maxHeight);
+            button.style.transform = `translate(${x}px, ${y}px)`;
+        }
+    </script>
+</body>
+</html>
+    
+    
